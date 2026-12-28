@@ -17,6 +17,13 @@ tabs.vim/
 └── README.md
 ```
 
+## Verify
+
+There are no tests: check a change in the editor, and report what was not checked.
+
+- Load only this checkout, from its root: `vim -Nu NONE -c 'set rtp^=.' -c 'runtime plugin/tabs.vim'`. The user's own config loads an installed copy instead.
+- Do the same in `nvim`, with `-u NONE`: some events exist in Vim only.
+
 ## Rules
 
 - **Match existing patterns** — read 2-3 similar files before writing new ones.

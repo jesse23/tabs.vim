@@ -83,6 +83,18 @@ Proposed → Accepted → (Implemented via Features table in SPEC)
 
 ---
 
+## Agent Instructions
+
+Instructions for coding agents live in `AGENTS.md`. Don't add a `CLAUDE.md` or `CLAUDE.local.md`: Claude Code then skips `AGENTS.md`.
+
+---
+
+## Verify
+
+Tests and builds don't show that a change works in the running program. Check it there, and report what was not checked. `AGENTS.md` has a short Verify section: how to start, what it needs, the traps.
+
+---
+
 ## MR Workflow
 
 ### Submitting a SPEC or ADR
