@@ -18,7 +18,7 @@ The repo contains two categories of files:
 | Category | Files | Should ship to users? |
 |----------|-------|-----------------------|
 | Plugin | `plugin/`, `autoload/`, `doc/`, `README.md`, `LICENSE` | Yes |
-| Dev tooling | `docs/`, `.claude/`, `AGENTS.md`, `skills-lock.json` | No |
+| Dev tooling | `harness/`, `.claude/`, `AGENTS.md`, `skills-lock.json` | No |
 
 vim-plug installs via `git clone` from the default branch (`main`). There is no native mechanism to exclude files at clone time. The only way to guarantee users receive only plugin files is to keep `main` clean by construction.
 

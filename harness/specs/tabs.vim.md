@@ -192,7 +192,7 @@ let g:tabs_vim_colors = {
 \ }
 ```
 
-**Design rationale:** This format is borrowed from lightline.vim's palette convention — compact, no named theme indirection, trivially composable. See ADR-002 for alternatives considered.
+**Design rationale:** This format is borrowed from lightline.vim's palette convention — compact, no named theme indirection, trivially composable. See ADR 002 for alternatives considered.
 
 ---
 
@@ -238,8 +238,8 @@ let g:tabs_vim_colors = {
 | **Direct Tab Jump** | Jump to tab 1-9 with `<leader>[1-9]` | — | ✅ |
 | **Tab Creation** | Create new tab with `<leader>wt`, via file picker with `<leader>ft` | — | ✅ |
 | **Tab Closing** | Close current tab or all but current with `<leader>x` / `<leader>X` | — | ✅ |
-| **Tab Appearance** | Dracula default theme; user-configurable colors via `g:tabs_vim_colors` | ADR-002 | ✅ |
-| **Mode Style Variants** | `g:tabs_vim_mode_style` supports `all` / `tabs` / `mode` display strategies | ADR-003 | ⬜ |
+| **Tab Appearance** | Dracula default theme; user-configurable colors via `g:tabs_vim_colors` | ADR 002 | ✅ |
+| **Mode Style Variants** | `g:tabs_vim_mode_style` supports `all` / `tabs` / `mode` display strategies | ADR 003 | ⬜ |
 | **Terminal in Tabs** | Toggle split terminals and spawn tab terminals (`<leader>h/ts/tv/tt`) | — | ✅ |
 | **File Tree Integration** | Open files in tabs from Fern file browser (`t` key) | — | ⬜ |
 | **Git Integration** | Open git-related output (diffs, logs) in tabs | — | ⬜ |
