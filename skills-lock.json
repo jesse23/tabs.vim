@@ -5,11 +5,6 @@
       "source": "wshobson/agents",
       "sourceType": "github",
       "computedHash": "bffeafc71791924809ca9e24bfe3f18e87b2a060dbe5484468b4ff06c8e693b2"
-    },
-    "create-live-spec": {
-      "source": "./docs/skills/create-live-spec",
-      "sourceType": "local",
-      "computedHash": "36acce4b9f9e55a4427f547d151cf11705ccf011fb5ecb164b9b2327c73a8f54"
     }
   }
 }
